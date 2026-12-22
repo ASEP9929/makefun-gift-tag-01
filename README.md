@@ -4,7 +4,7 @@
 
 Entry for the [make.fun bounty: The Strangest Gift Tag](https://make.fun/bounty/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103).
 
-A single original, fictional Christmas gift tag in English, one line and under 120 characters — written from the one witness who sees every midnight fridge raid, with a decoy-soup twist for the leftover thief.
+A single original, fictional Christmas gift tag in English, one line and under 120 characters — written from the one witness who sees every midnight fridge raid, gift-wrapping the evidence for the cake thief.
 
 ## Run
 
